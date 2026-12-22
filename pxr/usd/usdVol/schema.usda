@@ -491,6 +491,12 @@ class "ParticleFieldSphericalHarmonicsAttributeAPI" (
     doc = """A ParticleField related applied schema that provides spherical
             harmonics attributes to define the radiance of the particles.
 
+            The colorSpace metadata on the active coefficients attribute
+            describes the RGB reconstructed by evaluating the spherical
+            harmonics, including the representation's bias and clamping.
+            Color conversion must be applied to the reconstructed RGB, not
+            independently to the coefficients. The float and half attributes
+            should specify the same color space when both are authored.
             The spherical harmonics degree is constant across all the particles
             in the ParticleField.
 
@@ -558,6 +564,10 @@ class ParticleField3DGaussianSplat "ParticleField3DGaussianSplat" (
             It inherits from the ParticleField base prim, and has a set of
             applied schema automatically applied to provide the required
             attributes to define the necessary data from the original 3DGS paper.
+
+            This schema provides no default color space for the RGB reconstructed
+            from spherical harmonics. Set colorSpace on the coefficients attribute
+            or use ColorSpaceAPI on the splat prim or an ancestor.
 
             It also contains some rendering hints that can optionally inform
             how the splats should be rendered. These hints typically

@@ -12,6 +12,10 @@ It inherits from the ParticleField base prim, and has a set of
 built-in schema to provide the required attributes to define the necessary 
 data from the original 3DGS paper.
 
+This schema provides no default color space for the RGB reconstructed
+from spherical harmonics. Set `colorSpace` on the coefficients attribute
+or use `ColorSpaceAPI` on the splat prim or an ancestor.
+
 It also contains rendering hints that can optionally inform
 how the splats should be rendered. These hints typically
 correlate with choices that were made when the data was trained.

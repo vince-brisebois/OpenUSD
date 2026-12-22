@@ -7,6 +7,7 @@ set(DIRS
     usdShadeValidators
     usdSkelValidators
     usdUtilsValidators
+    usdVolValidators
 )
 
 foreach(d ${DIRS})

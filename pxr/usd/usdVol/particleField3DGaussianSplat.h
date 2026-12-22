@@ -50,6 +50,10 @@ class SdfAssetPath;
 /// applied schema automatically applied to provide the required
 /// attributes to define the necessary data from the original 3DGS paper.
 /// 
+/// This schema provides no default color space for the RGB reconstructed
+/// from spherical harmonics. Set colorSpace on the coefficients attribute
+/// or use ColorSpaceAPI on the splat prim or an ancestor.
+///
 /// It also contains some rendering hints that can optionally inform
 /// how the splats should be rendered. These hints typically
 /// corrolate with choices that were made when the data was trained.
